@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+    <head> 
+        <title>To Do List</title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+
+<body>
+
+<h3>To Do List</h3>
+
+<input type="text" id="task">
+<button onclick="addTask()">Add</button>
+
+<ul id="list"></ul>
+
+<script>
+function addTask() {
+
+  const input = document.getElementById("task")
+  const li = document.createElement("li")
+
+  li.textContent = input.value
+
+  document.getElementById("list").appendChild(li)
+
+  input.value = ""
+
+}
+</script>
+
+</body>
+</html>
